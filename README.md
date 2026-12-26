@@ -79,3 +79,37 @@ Copy `config.json` next to `dist/SecureExam.exe`.
 - Teacher-side remote termination of a session
 - Per-exam profiles and a database for results
 - Automated tests for the whitelist and config logic
+
+## Why I built this
+
+I spent a year studying in Malaysia, where exams were taken in a secure
+exam browser. It made testing fair for everyone, and I never had to think
+about whether the person next to me was cheating.
+
+When I came back home, my father told me how exams are often held here, and
+I realized that in many places they are not fair. Honest students lose out,
+and degrees lose their value. I wanted to help change that.
+
+Existing solutions can be complicated to set up, so I decided to build a
+simple but working system that universities could start using without much
+effort. That is why SecureExam is lightweight and is configured with a single
+file (`config.json`). The teacher dashboard is optional, and the exam
+browser works on its own.
+
+I plan to study Computer Science and this project was my first step into
+system programming and security.
+## What I learned
+
+- **GUI development:** building a kiosk-mode desktop app with PyQt6 and an
+  embedded web engine
+- **Operating system internals:** how Windows low-level keyboard hooks
+  (`WH_KEYBOARD_LL`) work, and why some shortcuts like Ctrl+Alt+Del cannot be
+  blocked from user mode
+- **Concurrency:** running the hook and the network reporter in background
+  threads without freezing the interface
+- **Client-server communication:** designing a small HTTP API with Flask and
+  authenticating requests with an API key
+- **Security thinking:** writing a threat model, storing passwords as hashes
+  instead of plain text, and being honest about what the system cannot prevent
+- **Software engineering:** configuration files, logging, packaging an .exe
+  with PyInstaller, and using Git and GitHub
