@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs created when the app runs
+exam_log.txt
+events.jsonl
+
+# Your real settings (keep only config.example.json in the repo)
+config.json
+
+# Build output from PyInstaller
+build/
+dist/
+*.spec

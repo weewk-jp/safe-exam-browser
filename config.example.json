@@ -1,0 +1,11 @@
+{
+  "start_url": "https://example.com",
+  "allowed_domains": ["example.com"],
+  "exit_password_sha256": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+  "exam_duration_minutes": 45,
+  "block_clipboard": true,
+  "blacklist_processes": ["discord", "telegram", "teamviewer", "anydesk", "obs64", "obs"],
+  "vm_processes": ["vboxservice", "vboxtray", "vmtoolsd", "vmwaretray", "qemu-ga"],
+  "teacher_server_url": "http://127.0.0.1:5000",
+  "api_key": "change-me"
+}
